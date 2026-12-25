@@ -9,7 +9,8 @@ st.title("维格表 Word 批量生成器")
 
 # ===== 配置区 =====
 st.sidebar.header("维格表配置")
-api_token = st.secrets.get("spcdCAruZAr1W", "")datasheet_id = st.sidebar.text_input("Datasheet ID (dst...)")
+api_token = st.secrets.get("spcdCArUzArlW", "")
+datasheet_id = st.sidebar.text_input("Datasheet ID (dst...)")
 view_id = st.sidebar.text_input("View ID (可选，viw...)")
 attach_fields = st.sidebar.text_input("附件字段名（逗号分隔）", value="附件mandat,附件status")
 max_records = st.sidebar.number_input("最多拉取记录数", min_value=1, max_value=1000, value=100)
